@@ -232,8 +232,3 @@ Catálogo de produtos com SKUs, preços e informações de compliance.
 
 Este projeto é proprietário e confidencial.
 
-## 📧 Contato
-
-Para mais informações, entre em contato com a equipe de desenvolvimento.
-
----
