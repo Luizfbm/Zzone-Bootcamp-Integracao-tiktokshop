@@ -237,5 +237,3 @@ Este projeto é proprietário e confidencial.
 Para mais informações, entre em contato com a equipe de desenvolvimento.
 
 ---
-
-**Desenvolvido com ❤️ pela equipe Inbazz**
